@@ -10,4 +10,24 @@ export const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full',
   },
+  {
+    path: 'ulster',
+    loadComponent: () => import('./ulster/ulster.page').then( m => m.UlsterPage)
+  },
+  {
+    path: 'munster',
+    loadComponent: () => import('./munster/munster.page').then( m => m.MunsterPage)
+  },
+  {
+    path: 'connacht',
+    loadComponent: () => import('./connacht/connacht.page').then( m => m.ConnachtPage)
+  },
+  {
+    path: 'leinster',
+    loadComponent: () => import('./leinster/leinster.page').then( m => m.LeinsterPage)
+  },
+  {
+    path: 'leinstercounty',
+    loadComponent: () => import('./leinstercounty/leinstercounty.page').then( m => m.LeinstercountyPage)
+  },
 ];
