@@ -6,6 +6,7 @@
   </ion-toolbar>
 </ion-header>
 
+<!-- // The content of the page's main view goes here. The router-outlet element acts as a placeholder that Angular dynamically fills based on the current router state. -->
 <ion-content [fullscreen]="true">
   <ion-header collapse="condense">
     <ion-toolbar>
@@ -13,9 +14,12 @@
     </ion-toolbar>
   </ion-header>
 
+  <!-- // The router-outlet element is a directive that Angular uses to display the components based on the current route. When a user navigates to a specific route, Angular will render the corresponding component within this outlet. -->
   <div id="container">
     <ul>
-     <li [routerLink]="['/ulster']" > Ulster</li>
+      <!-- // The [routerLink] directive is used to define the navigation links in the template. It allows you to specify the path to navigate to when the link is clicked. In this case, each list item corresponds to a different province of Ireland, and clicking on it will navigate to the respective route. -->
+       <!-- //links to the different provinces of Ireland -->
+     <li [routerLink]="['/ulster']" > Ulster</li> 
       <li [routerLink]="['/munster']">   Munster</li>
       <li [routerLink]="['/connacht']">   Connacht</li>
       <li [routerLink]="['/leinster']">   Leinster</li>
